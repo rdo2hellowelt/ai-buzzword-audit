@@ -16,6 +16,8 @@
 **One buzzword a day. One audit a month. Filed from Room 21, K'Town.**
 *Ein Modewort am Tag. Ein Audit im Monat. Aus Zimmer 21, K'Town.*
 
+**🌐 [Website · Room 21](https://rdo2hellowelt.github.io/ai-buzzword-audit/)**
+
 [Home](README.md) · [Buzzer of the Day](daily/README.md) · [Weekly](weekly/README.md) · [Monthly](monthly/README.md) · [Yearly](yearly/README.md) · [Glossary](glossary/README.md) · [Features](features/README.md)
 
 </div>
@@ -50,25 +52,21 @@ The year-end finale: 12 survivors, 40 retired hype words, and Agentic crowned Bu
 | When | What | Note |
 | :-- | :-- | :-- |
 | 24 Dec 2026 | Operation Yuletide Zenith, Year Two: Is Santa Agentic? | Hans Müller on Medium, teaser for Season 1 |
-| soon | Buzzer of the Day · Season 1 | 28 words, one a day |
+| daily | Buzzer of the Day · Beta | Beta: one fresh word every morning at 8:45 until 10 January |
+| 11 Jan 2027 | Buzzer of the Day · Season 1 | 28 words, one a day |
 
 ## 👥 Who · Wer
 
-- **Hans Müller** writes the monthly audit, keeps the Nerd Box in Room 21 and reads one buzzword a day. Sunglasses, argyle vest, pointer in his left hand.
-- **Sir Henry** pulls the face of the day. He never says a word.
+**Hans Müller** writes the monthly audit, keeps the Nerd Box in Room 21 and reads one buzzword a day. Sunglasses, argyle vest, pointer in his left hand. **Sir Henry** pulls the face of the day. He never says a word.
 
 *Fictional characters from [The Gossip of K'Town](https://www.tiktok.com/@thegossipofktown). German suburb. American radio.*
 
-## 🍎🍐 Also from Room 21 · Auch aus Zimmer 21
+## 🍎🍐 Also from K'Town · Auch aus K'Town
 
-| Repo | What |
-| :-- | :-- |
-| [apfelkern](https://github.com/rdo2hellowelt/apfelkern) | **Apfel**: Claude Code skill that reviews work dialogs against Apple's Human Interface Guidelines, live, every finding with a source |
-| [birnenkern](https://github.com/rdo2hellowelt/birnenkern) | **Birne**: Claude Code skill that draws how a system is built as a technical sheet after DIN, ink on white |
-| [on-the-soundtrack](https://github.com/rdo2hellowelt/on-the-soundtrack) | **On the Soundtrack**: Emmy's Morning Show, the true story behind the song, then a moment from K'Town |
+[The Gossip](https://rdo2hellowelt.github.io/the-gossip/) · [On the Soundtrack](https://rdo2hellowelt.github.io/on-the-soundtrack/) · [Sir Henry's Chronicles](https://rdo2hellowelt.github.io/sir-henrys-chronicles/) · [apfelkern](https://github.com/rdo2hellowelt/apfelkern) · [birnenkern](https://github.com/rdo2hellowelt/birnenkern)
 
 ## ⚖️ Fine print · Kleingedrucktes
 
 We don't post. We won't declare.
 
-Texts and images: [CC BY 4.0](LICENSE.md) · Texte und Bilder: CC BY 4.0.
+Texts and images: [CC BY 4.0](https://github.com/rdo2hellowelt/ai-buzzword-audit/blob/main/LICENSE.md) · [RSS feed](https://rdo2hellowelt.github.io/ai-buzzword-audit/feed.xml) · [Website](https://rdo2hellowelt.github.io/ai-buzzword-audit/) · [Source on GitHub](https://github.com/rdo2hellowelt/ai-buzzword-audit)
