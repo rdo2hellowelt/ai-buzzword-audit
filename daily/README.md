@@ -8,7 +8,7 @@
 > ## 🔔 Buzzer of the Day
 > **Coming soon** · one word a day, read out by Hans Müller in Room 21.
 >
-> Until then the reigning word is **Agentic**, #1 in the [November 2026 audit](../monthly/2026/2026-11_agent-washing.md).
+> Until then the reigning word is **Agentic**, #1 in the [December 2026 audit](../monthly/2026/2026-12_the-12-survivors.md).
 >
 > *Bald jeden Morgen ein Wort. Bis dahin regiert „Agentic“.*
 

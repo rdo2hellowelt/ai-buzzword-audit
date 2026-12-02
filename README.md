@@ -23,7 +23,7 @@
 > ## 🔔 Buzzer of the Day
 > **Coming soon** · one word a day, read out by Hans Müller in Room 21.
 >
-> Until then the reigning word is **Agentic**, #1 in the [November 2026 audit](monthly/2026/2026-11_agent-washing.md).
+> Until then the reigning word is **Agentic**, #1 in the [December 2026 audit](monthly/2026/2026-12_the-12-survivors.md).
 >
 > *Bald jeden Morgen ein Wort. Bis dahin regiert „Agentic“.*
 
@@ -31,8 +31,8 @@
 
 ## 📰 Latest edition · Neueste Ausgabe
 
-**[The AI Buzzword Audit · November 2026](monthly/2026/2026-11_agent-washing.md)**
-Agent washing, the S-1 as the new whitepaper, $750B capex and the turn to agent memory.
+**[The AI Buzzword Audit · December 2026: The 12 Buzzwords That Survived 2026 (and the 40 That Didn't)](monthly/2026/2026-12_the-12-survivors.md)**
+The year-end finale: 12 survivors, 40 retired hype words, and Agentic crowned Buzzer of the Year 2026.
 
 ## 🗂️ What's in here · Was hier liegt
 
@@ -49,10 +49,8 @@ Agent washing, the S-1 as the new whitepaper, $750B capex and the turn to agent 
 
 | When | What | Note |
 | :-- | :-- | :-- |
-| December 2026 | The AI Buzzword Audit · December 2026: The 12 Buzzwords That Survived 2026 (and the 40 That Didn't) | year-end edition by Hans Müller |
-| soon | Operation Yuletide Zenith, Year Two: Is Santa Agentic? | Hans Müller on Medium, teaser for Season 1 |
+| 24 Dec 2026 | Operation Yuletide Zenith, Year Two: Is Santa Agentic? | Hans Müller on Medium, teaser for Season 1 |
 | soon | Buzzer of the Day · Season 1 | 28 words, one a day |
-| soon | The AI Buzzword Audit · 2026 annual | the long view on 2026 |
 
 ## 👥 Who · Wer
 

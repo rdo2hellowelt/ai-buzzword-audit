@@ -7,7 +7,7 @@
 
 | Month | Edition | Type | In one line | Top words |
 | :-- | :-- | :-- | :-- | :-- |
-| **December 2026** | *The AI Buzzword Audit · December 2026: The 12 Buzzwords That Survived 2026 (and the 40 That Didn't)* | upcoming | year-end edition by Hans Müller | |
+| **December 2026** | [The AI Buzzword Audit · December 2026: The 12 Buzzwords That Survived 2026 (and the 40 That Didn't)](2026-12_the-12-survivors.md) | Article | The year-end finale: 12 survivors, 40 retired hype words, and Agentic crowned Buzzer of the Year 2026. | Agentic, Agent Washing, Test-Time Compute |
 | **November 2026** | [The AI Buzzword Audit · November 2026](2026-11_agent-washing.md) | Article | Agent washing, the S-1 as the new whitepaper, $750B capex and the turn to agent memory. | Agentic, Agent Washing, S-1 / IPO |
 | **October 2026** | [The AI Buzzword Audit · October 2026](2026-10_the-agentic-boardroom.md) | Article | The Agentic Boardroom: A2A protocol, the 45-second thinking pause and Control-First Governance. | Agentic, Reasoning, Orchestration |
 | **September 2026** | [The Great Decoupling: How We Stopped Thinking and Learned to Orchestrate Agent Swarms](2026-09_the-great-decoupling.de.md) 🇩🇪 | Essay | Ironischer Blick auf den KI-Hype im Spätsommer 2026: Agent Swarms, Embodied AI, BitNet. | Inference-Time Scaling, Agent Swarms, Embodied AI |

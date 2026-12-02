@@ -4,4 +4,4 @@
 
 | Year | Editions | Latest |
 | :-- | --: | :-- |
-| [2026](2026/README.md) | 7 | [The AI Buzzword Audit · November 2026](2026/2026-11_agent-washing.md) |
+| [2026](2026/README.md) | 8 | [The AI Buzzword Audit · December 2026: The 12 Buzzwords That Survived 2026 (and the 40 That Didn't)](2026/2026-12_the-12-survivors.md) |
