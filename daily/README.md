@@ -6,10 +6,13 @@
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
 > ## 🔔 Buzzer of the Day
-> **Coming soon** · one word a day, read out by Hans Müller in Room 21.
+> ### [Agentic Commerce](2026-12/2026-12-03_beta02_agentic-commerce.md)
+> **AI agents that handle buying for you: they find products, decide, and pay. Sensitive purchases usually still need human approval. Several companies are building shared protocols so agents and shops can talk to each other.**
 >
-> Until then the reigning word is **Agentic**, #1 in the [December 2026 audit](../monthly/2026/2026-12_the-12-survivors.md).
->
-> *Bald jeden Morgen ein Wort. Bis dahin regiert „Agentic“.*
+> *Beta · Day 2/40 · Thu 3 Dec 2026 · read out by Hans Müller in Room 21*
 
-*Coming soon · Bald.*
+### 2026-W49 · [weekly report](../weekly/2026-W49.md)
+
+| Day | Date | Word | In plain English |
+| :-- | :-- | :-- | :-- |
+| 2 | Thu 3 Dec 2026 | **[Agentic Commerce](2026-12/2026-12-03_beta02_agentic-commerce.md)** | AI agents that handle buying for you: they find products, decide, and pay. Sensitive purchases usually still need human approval. Several companies are building shared protocols so agents and shops can talk to each other. |

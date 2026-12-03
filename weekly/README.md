@@ -5,5 +5,6 @@
 **EN:** Seven buzzwords a week, in one table.
 **DE:** Sieben Modewörter pro Woche, in einer Tabelle.
 
-*The first weekly report appears with the first week of buzzers.*
-*Der erste Wochenbericht kommt mit der ersten Buzzer-Woche.*
+| Week | Dates | Words |
+| :-- | :-- | :-- |
+| [2026-W49](2026-W49.md) | Thu 3 Dec 2026 – Thu 3 Dec 2026 | Agentic Commerce |
