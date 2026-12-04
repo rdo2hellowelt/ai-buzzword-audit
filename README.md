@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [Agentic Commerce](daily/2026-12/2026-12-03_beta02_agentic-commerce.md)
-> **AI agents that handle buying for you: they find products, decide, and pay. Sensitive purchases usually still need human approval. Several companies are building shared protocols so agents and shops can talk to each other.**
+> ### [AI Factory](daily/2026-12/2026-12-04_beta03_ai-factory.md)
+> **A data center built and marketed for AI work. Vendors describe it as covering the whole lifecycle from data to training and deployment. Critics say it is mostly a rebrand of the data center.**
 >
-> *Beta · Day 2/40 · Thu 3 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 3/40 · Fri 4 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 
