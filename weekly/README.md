@@ -7,4 +7,4 @@
 
 | Week | Dates | Words |
 | :-- | :-- | :-- |
-| [2026-W49](2026-W49.md) | Thu 3 Dec 2026 – Fri 4 Dec 2026 | Agentic Commerce · AI Factory |
+| [2026-W49](2026-W49.md) | Thu 3 Dec 2026 – Sat 5 Dec 2026 | Agentic Commerce · AI Factory · Neocloud |

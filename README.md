@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [AI Factory](daily/2026-12/2026-12-04_beta03_ai-factory.md)
-> **A data center built and marketed for AI work. Vendors describe it as covering the whole lifecycle from data to training and deployment. Critics say it is mostly a rebrand of the data center.**
+> ### [Neocloud](daily/2026-12/2026-12-05_beta04_neocloud.md)
+> **A cloud provider built for AI work. It rents out GPU computing power for training and running models, instead of offering the wide range of services the big cloud companies sell.**
 >
-> *Beta · Day 3/40 · Fri 4 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 4/40 · Sat 5 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 
