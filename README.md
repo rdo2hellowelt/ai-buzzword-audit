@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [Neocloud](daily/2026-12/2026-12-05_beta04_neocloud.md)
-> **A cloud provider built for AI work. It rents out GPU computing power for training and running models, instead of offering the wide range of services the big cloud companies sell.**
+> ### [Inference Economy](daily/2026-12/2026-12-06_beta05_inference-economy.md)
+> **Training builds an AI model once; inference is running it, repeatedly, for many users and apps. The term describes the economic activity around that ongoing operation. It has no single standard definition.**
 >
-> *Beta · Day 4/40 · Sat 5 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 5/40 · Sun 6 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 
