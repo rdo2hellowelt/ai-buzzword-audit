@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [Inference Economy](daily/2026-12/2026-12-06_beta05_inference-economy.md)
-> **Training builds an AI model once; inference is running it, repeatedly, for many users and apps. The term describes the economic activity around that ongoing operation. It has no single standard definition.**
+> ### [Digital Labor](daily/2026-12/2026-12-07_beta06_digital-labor.md)
+> **Digital labor means using AI agents and automation to carry out tasks that used to need human judgment. It is another name for software doing work, mostly pitched by vendors as a digital workforce.**
 >
-> *Beta · Day 5/40 · Sun 6 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 6/40 · Mon 7 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 

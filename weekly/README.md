@@ -7,4 +7,5 @@
 
 | Week | Dates | Words |
 | :-- | :-- | :-- |
+| [2026-W50](2026-W50.md) | Mon 7 Dec 2026 – Mon 7 Dec 2026 | Digital Labor |
 | [2026-W49](2026-W49.md) | Thu 3 Dec 2026 – Sun 6 Dec 2026 | Agentic Commerce · AI Factory · Neocloud · Inference Economy |

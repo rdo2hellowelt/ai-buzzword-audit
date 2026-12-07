@@ -6,10 +6,10 @@
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
 > ## 🔔 Buzzer of the Day
-> ### [Inference Economy](2026-12/2026-12-06_beta05_inference-economy.md)
-> **Training builds an AI model once; inference is running it, repeatedly, for many users and apps. The term describes the economic activity around that ongoing operation. It has no single standard definition.**
+> ### [Digital Labor](2026-12/2026-12-07_beta06_digital-labor.md)
+> **Digital labor means using AI agents and automation to carry out tasks that used to need human judgment. It is another name for software doing work, mostly pitched by vendors as a digital workforce.**
 >
-> *Beta · Day 5/40 · Sun 6 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 6/40 · Mon 7 Dec 2026 · read out by Hans Müller in Room 21*
 
 ### 2026-W49 · [weekly report](../weekly/2026-W49.md)
 
@@ -19,3 +19,9 @@
 | 3 | Fri 4 Dec 2026 | **[AI Factory](2026-12/2026-12-04_beta03_ai-factory.md)** | A data center built and marketed for AI work. Vendors describe it as covering the whole lifecycle from data to training and deployment. Critics say it is mostly a rebrand of the data center. |
 | 4 | Sat 5 Dec 2026 | **[Neocloud](2026-12/2026-12-05_beta04_neocloud.md)** | A cloud provider built for AI work. It rents out GPU computing power for training and running models, instead of offering the wide range of services the big cloud companies sell. |
 | 5 | Sun 6 Dec 2026 | **[Inference Economy](2026-12/2026-12-06_beta05_inference-economy.md)** | Training builds an AI model once; inference is running it, repeatedly, for many users and apps. The term describes the economic activity around that ongoing operation. It has no single standard definition. |
+
+### 2026-W50 · [weekly report](../weekly/2026-W50.md)
+
+| Day | Date | Word | In plain English |
+| :-- | :-- | :-- | :-- |
+| 6 | Mon 7 Dec 2026 | **[Digital Labor](2026-12/2026-12-07_beta06_digital-labor.md)** | Digital labor means using AI agents and automation to carry out tasks that used to need human judgment. It is another name for software doing work, mostly pitched by vendors as a digital workforce. |
