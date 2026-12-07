@@ -1,0 +1,25 @@
+:root{--nacht:#1d1830;--dusk:#3b2f5c;--ziegel:#8a3b2c;--creme:#f3e9d2;--tinte:#1c1a22;--tafel:#2f5d45;--gold:#e8b34a;--lampe:#7ed957;--grau:#8d86a3}
+*{box-sizing:border-box}html{background:var(--nacht)}body{margin:0;color:var(--creme);font:16px/1.6 ui-monospace,"SF Mono",Menlo,Consolas,monospace;background:linear-gradient(var(--dusk),var(--nacht) 520px)}
+a{color:var(--gold)}img{image-rendering:pixelated;display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--creme)}.brand b{color:var(--gold)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;text-transform:uppercase;letter-spacing:.08em}.nav a{text-decoration:none;color:var(--creme);opacity:.8}.nav a:hover{opacity:1;color:var(--gold)}
+.px{border:4px solid var(--tinte);box-shadow:6px 6px 0 var(--tinte);background:var(--creme);color:var(--tinte)}
+.hero{display:grid;grid-template-columns:minmax(260px,440px) 1fr;gap:36px;align-items:start;padding:12px 0 40px}
+.hero .haus{border:4px solid var(--tinte);box-shadow:6px 6px 0 var(--tinte)}
+.lbl{display:inline-block;background:var(--tinte);color:var(--lampe);font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding:4px 10px;margin:0 0 14px}
+.karte{padding:26px 28px}.karte h1{font:800 clamp(32px,5vw,58px)/1.02 ui-monospace,Menlo,monospace;margin:4px 0 14px;letter-spacing:-.02em;text-transform:uppercase}
+.wanted{font-weight:700;border-top:3px dashed var(--tinte);border-bottom:3px dashed var(--tinte);padding:10px 0;margin:0 0 16px}
+.hans{background:var(--tafel);color:var(--creme);padding:16px 18px;margin:0 0 16px;border:4px solid var(--tinte)}.hans small{display:block;opacity:.75;margin-top:6px}
+.klar b{background:var(--gold);padding:0 4px}.meta{font-size:13px;color:#5b5568;margin:12px 0 0}.quellen{font-size:13px;margin:10px 0 0}.quellen a{color:#7a3a14}
+h2{font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:44px 0 14px}
+.buch{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.buch a{text-decoration:none;display:block;padding:14px 16px}.buch a:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--tinte)}
+.buch .w{font-weight:800;font-size:19px;text-transform:uppercase}.buch .s{font-size:13px;color:#5b5568}
+.audits{list-style:none;padding:0;margin:0;display:grid;gap:8px}.audits li{background:rgba(243,233,210,.07);padding:10px 14px;border-left:4px solid var(--gold)}
+.leer{padding:22px;color:var(--grau)}
+.tag{display:grid;grid-template-columns:minmax(240px,380px) 1fr;gap:36px;align-items:start;padding:12px 0 40px}
+footer{background:#120f1e;margin-top:56px;padding:40px 0 48px;font-size:14px;color:#cfc7dd}footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+footer h4{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}footer .breit{grid-column:1/-1}footer ol,footer ul{padding-left:20px;margin:0 0 10px}
+@media(max-width:760px){.hero,.tag{grid-template-columns:1fr}}
