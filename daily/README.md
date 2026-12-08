@@ -6,10 +6,10 @@
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
 > ## 🔔 Buzzer of the Day
-> ### [Digital Labor](2026-12/2026-12-07_beta06_digital-labor.md)
-> **Digital labor means using AI agents and automation to carry out tasks that used to need human judgment. It is another name for software doing work, mostly pitched by vendors as a digital workforce.**
+> ### [Sovereign Cloud](2026-12/2026-12-08_beta07_sovereign-cloud.md)
+> **A sovereign cloud is cloud computing set up so that data, infrastructure and operations stay under the laws of a specific country or region. Vendors pitch it as a way to meet local compliance rules.**
 >
-> *Beta · Day 6/40 · Mon 7 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 7/40 · Tue 8 Dec 2026 · read out by Hans Müller in Room 21*
 
 ### 2026-W49 · [weekly report](../weekly/2026-W49.md)
 
@@ -25,3 +25,4 @@
 | Day | Date | Word | In plain English |
 | :-- | :-- | :-- | :-- |
 | 6 | Mon 7 Dec 2026 | **[Digital Labor](2026-12/2026-12-07_beta06_digital-labor.md)** | Digital labor means using AI agents and automation to carry out tasks that used to need human judgment. It is another name for software doing work, mostly pitched by vendors as a digital workforce. |
+| 7 | Tue 8 Dec 2026 | **[Sovereign Cloud](2026-12/2026-12-08_beta07_sovereign-cloud.md)** | A sovereign cloud is cloud computing set up so that data, infrastructure and operations stay under the laws of a specific country or region. Vendors pitch it as a way to meet local compliance rules. |
