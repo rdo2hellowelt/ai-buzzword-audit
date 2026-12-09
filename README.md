@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [Sovereign Cloud](daily/2026-12/2026-12-08_beta07_sovereign-cloud.md)
-> **A sovereign cloud is cloud computing set up so that data, infrastructure and operations stay under the laws of a specific country or region. Vendors pitch it as a way to meet local compliance rules.**
+> ### [Agent Observability](daily/2026-12/2026-12-09_beta08_agent-observability.md)
+> **Agent observability means recording and monitoring what AI agents do in production: their reasoning steps, tool calls and outputs. The aim is to debug problems, enforce guardrails and prove compliance.**
 >
-> *Beta · Day 7/40 · Tue 8 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 8/40 · Wed 9 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 

@@ -7,5 +7,5 @@
 
 | Week | Dates | Buzzer of the Week | Words |
 | :-- | :-- | :-- | :-- |
-| [2026-W50](2026-W50.md) | Mon 7 Dec 2026 – Tue 8 Dec 2026 | – | Digital Labor · Sovereign Cloud |
+| [2026-W50](2026-W50.md) | Mon 7 Dec 2026 – Wed 9 Dec 2026 | – | Digital Labor · Sovereign Cloud · Agent Observability |
 | [2026-W49](2026-W49.md) | Thu 3 Dec 2026 – Sun 6 Dec 2026 | 🏆 AI Factory | Agentic Commerce · AI Factory · Neocloud · Inference Economy |
