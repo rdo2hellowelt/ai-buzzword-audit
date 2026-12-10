@@ -6,10 +6,10 @@
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
 > ## 🔔 Buzzer of the Day
-> ### [Agent Observability](2026-12/2026-12-09_beta08_agent-observability.md)
-> **Agent observability means recording and monitoring what AI agents do in production: their reasoning steps, tool calls and outputs. The aim is to debug problems, enforce guardrails and prove compliance.**
+> ### [Agentic Web](2026-12/2026-12-10_beta09_agentic-web.md)
+> **The part of the internet where AI agents, not only people, visit sites and act on them for users. It is described as a new visitor class that is measured separately from human traffic.**
 >
-> *Beta · Day 8/40 · Wed 9 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 9/40 · Thu 10 Dec 2026 · read out by Hans Müller in Room 21*
 
 ### 2026-W49 · [weekly report](../weekly/2026-W49.md)
 
@@ -27,3 +27,4 @@
 | 6 | Mon 7 Dec 2026 | **[Digital Labor](2026-12/2026-12-07_beta06_digital-labor.md)** | Digital labor means using AI agents and automation to carry out tasks that used to need human judgment. It is another name for software doing work, mostly pitched by vendors as a digital workforce. |
 | 7 | Tue 8 Dec 2026 | **[Sovereign Cloud](2026-12/2026-12-08_beta07_sovereign-cloud.md)** | A sovereign cloud is cloud computing set up so that data, infrastructure and operations stay under the laws of a specific country or region. Vendors pitch it as a way to meet local compliance rules. |
 | 8 | Wed 9 Dec 2026 | **[Agent Observability](2026-12/2026-12-09_beta08_agent-observability.md)** | Agent observability means recording and monitoring what AI agents do in production: their reasoning steps, tool calls and outputs. The aim is to debug problems, enforce guardrails and prove compliance. |
+| 9 | Thu 10 Dec 2026 | **[Agentic Web](2026-12/2026-12-10_beta09_agentic-web.md)** | The part of the internet where AI agents, not only people, visit sites and act on them for users. It is described as a new visitor class that is measured separately from human traffic. |

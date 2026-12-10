@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [Agent Observability](daily/2026-12/2026-12-09_beta08_agent-observability.md)
-> **Agent observability means recording and monitoring what AI agents do in production: their reasoning steps, tool calls and outputs. The aim is to debug problems, enforce guardrails and prove compliance.**
+> ### [Agentic Web](daily/2026-12/2026-12-10_beta09_agentic-web.md)
+> **The part of the internet where AI agents, not only people, visit sites and act on them for users. It is described as a new visitor class that is measured separately from human traffic.**
 >
-> *Beta · Day 8/40 · Wed 9 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 9/40 · Thu 10 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 
