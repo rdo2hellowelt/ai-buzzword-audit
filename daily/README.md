@@ -6,10 +6,10 @@
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
 > ## 🔔 Buzzer of the Day
-> ### [Agentic Web](2026-12/2026-12-10_beta09_agentic-web.md)
-> **The part of the internet where AI agents, not only people, visit sites and act on them for users. It is described as a new visitor class that is measured separately from human traffic.**
+> ### [Agent Sprawl](2026-12/2026-12-12_beta11_agent-sprawl.md)
+> **The uncontrolled growth of custom AI agents across an organization without central oversight, creating duplicate tools, hidden costs, and security gaps.**
 >
-> *Beta · Day 9/40 · Thu 10 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 11/40 · Sat 12 Dec 2026 · read out by Hans Müller in Room 21*
 
 ### 2026-W49 · [weekly report](../weekly/2026-W49.md)
 
@@ -28,3 +28,5 @@
 | 7 | Tue 8 Dec 2026 | **[Sovereign Cloud](2026-12/2026-12-08_beta07_sovereign-cloud.md)** | A sovereign cloud is cloud computing set up so that data, infrastructure and operations stay under the laws of a specific country or region. Vendors pitch it as a way to meet local compliance rules. |
 | 8 | Wed 9 Dec 2026 | **[Agent Observability](2026-12/2026-12-09_beta08_agent-observability.md)** | Agent observability means recording and monitoring what AI agents do in production: their reasoning steps, tool calls and outputs. The aim is to debug problems, enforce guardrails and prove compliance. |
 | 9 | Thu 10 Dec 2026 | **[Agentic Web](2026-12/2026-12-10_beta09_agentic-web.md)** | The part of the internet where AI agents, not only people, visit sites and act on them for users. It is described as a new visitor class that is measured separately from human traffic. |
+| 10 | Fri 11 Dec 2026 | **[Context Rot](2026-12/2026-12-11_beta10_context-rot.md)** | The gradual drop in an AI model's accuracy as the input prompt or conversation history grows longer, even long before hitting the advertised token limit. |
+| 11 | Sat 12 Dec 2026 | **[Agent Sprawl](2026-12/2026-12-12_beta11_agent-sprawl.md)** | The uncontrolled growth of custom AI agents across an organization without central oversight, creating duplicate tools, hidden costs, and security gaps. |

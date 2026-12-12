@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [Agentic Web](daily/2026-12/2026-12-10_beta09_agentic-web.md)
-> **The part of the internet where AI agents, not only people, visit sites and act on them for users. It is described as a new visitor class that is measured separately from human traffic.**
+> ### [Agent Sprawl](daily/2026-12/2026-12-12_beta11_agent-sprawl.md)
+> **The uncontrolled growth of custom AI agents across an organization without central oversight, creating duplicate tools, hidden costs, and security gaps.**
 >
-> *Beta · Day 9/40 · Thu 10 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 11/40 · Sat 12 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 
