@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [Agent Sprawl](daily/2026-12/2026-12-12_beta11_agent-sprawl.md)
-> **The uncontrolled growth of custom AI agents across an organization without central oversight, creating duplicate tools, hidden costs, and security gaps.**
+> ### [Frontier Firm](daily/2026-12/2026-12-13_beta12_frontier-firm.md)
+> **Microsoft's label for a company organized around AI agents working alongside employees. It comes from its own Work Trend Index survey, so it is part research, part sales pitch.**
 >
-> *Beta · Day 11/40 · Sat 12 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 12/40 · Sun 13 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 
