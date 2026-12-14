@@ -5,7 +5,7 @@
 **EN:** One AI buzzword a day, read out by Hans Müller in Room 21 and translated into plain English.
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
-> ## 🔔 Buzzer of the Day
+> ## 🔔 Buzzer of the Day · latest
 > ### [Frontier Firm](2026-12/2026-12-13_beta12_frontier-firm.md)
 > **Microsoft's label for a company organized around AI agents working alongside employees. It comes from its own Work Trend Index survey, so it is part research, part sales pitch.**
 >

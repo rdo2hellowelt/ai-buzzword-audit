@@ -22,7 +22,7 @@
 
 </div>
 
-> ## 🔔 Buzzer of the Day
+> ## 🔔 Buzzer of the Day · latest
 > ### [Frontier Firm](daily/2026-12/2026-12-13_beta12_frontier-firm.md)
 > **Microsoft's label for a company organized around AI agents working alongside employees. It comes from its own Work Trend Index survey, so it is part research, part sales pitch.**
 >
