@@ -22,11 +22,11 @@
 
 </div>
 
-> ## 🔔 Buzzer of the Day · latest
-> ### [Frontier Firm](daily/2026-12/2026-12-13_beta12_frontier-firm.md)
-> **Microsoft's label for a company organized around AI agents working alongside employees. It comes from its own Work Trend Index survey, so it is part research, part sales pitch.**
+> ## 🔔 Buzzer of the Day
+> ### [Agent Identity](daily/2026-12/2026-12-15_beta14_agent-identity.md)
+> **A security idea: each AI agent gets its own verifiable digital identity, tied to its owner and permissions, instead of borrowing a person's login or a shared account. That makes its actions traceable and revocable.**
 >
-> *Beta · Day 12/40 · Sun 13 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 14/40 · Tue 15 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 

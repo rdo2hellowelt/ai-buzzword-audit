@@ -7,5 +7,6 @@
 
 | Week | Dates | Buzzer of the Week (edition) | Words |
 | :-- | :-- | :-- | :-- |
+| [2026-W51](2026-W51.md) | Tue 15 Dec 2026 – Tue 15 Dec 2026 | – | Agent Identity |
 | [2026-W50](2026-W50.md) | Mon 7 Dec 2026 – Sun 13 Dec 2026 | 🏆 Digital Labor (2026-W51) | Digital Labor · Sovereign Cloud · Agent Observability · Agentic Web · Context Rot · Agent Sprawl · Frontier Firm |
 | [2026-W49](2026-W49.md) | Thu 3 Dec 2026 – Sun 6 Dec 2026 | 🏆 AI Factory (2026-W50) | Agentic Commerce · AI Factory · Neocloud · Inference Economy |

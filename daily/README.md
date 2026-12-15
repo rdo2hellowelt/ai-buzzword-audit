@@ -5,11 +5,11 @@
 **EN:** One AI buzzword a day, read out by Hans Müller in Room 21 and translated into plain English.
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
-> ## 🔔 Buzzer of the Day · latest
-> ### [Frontier Firm](2026-12/2026-12-13_beta12_frontier-firm.md)
-> **Microsoft's label for a company organized around AI agents working alongside employees. It comes from its own Work Trend Index survey, so it is part research, part sales pitch.**
+> ## 🔔 Buzzer of the Day
+> ### [Agent Identity](2026-12/2026-12-15_beta14_agent-identity.md)
+> **A security idea: each AI agent gets its own verifiable digital identity, tied to its owner and permissions, instead of borrowing a person's login or a shared account. That makes its actions traceable and revocable.**
 >
-> *Beta · Day 12/40 · Sun 13 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 14/40 · Tue 15 Dec 2026 · read out by Hans Müller in Room 21*
 
 ### 2026-W49 · [weekly report](../weekly/2026-W49.md)
 
@@ -31,3 +31,9 @@
 | 10 | Fri 11 Dec 2026 | **[Context Rot](2026-12/2026-12-11_beta10_context-rot.md)** | The gradual drop in an AI model's accuracy as the input prompt or conversation history grows longer, even long before hitting the advertised token limit. |
 | 11 | Sat 12 Dec 2026 | **[Agent Sprawl](2026-12/2026-12-12_beta11_agent-sprawl.md)** | The uncontrolled growth of custom AI agents across an organization without central oversight, creating duplicate tools, hidden costs, and security gaps. |
 | 12 | Sun 13 Dec 2026 | **[Frontier Firm](2026-12/2026-12-13_beta12_frontier-firm.md)** | Microsoft's label for a company organized around AI agents working alongside employees. It comes from its own Work Trend Index survey, so it is part research, part sales pitch. |
+
+### 2026-W51 · [weekly report](../weekly/2026-W51.md)
+
+| Day | Date | Word | In plain English |
+| :-- | :-- | :-- | :-- |
+| 14 | Tue 15 Dec 2026 | **[Agent Identity](2026-12/2026-12-15_beta14_agent-identity.md)** | A security idea: each AI agent gets its own verifiable digital identity, tied to its owner and permissions, instead of borrowing a person's login or a shared account. That makes its actions traceable and revocable. |
