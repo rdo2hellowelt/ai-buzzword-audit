@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [Agentic SOC](daily/2026-12/2026-12-16_beta15_agentic-soc.md)
-> **A security operations centre where AI agents handle alert triage and investigation on their own, with humans supervising and approving key decisions, instead of an AI assistant that only suggests things to analysts.**
+> ### [Shadow AI](daily/2026-12/2026-12-17_beta16_shadow-ai.md)
+> **Employees using AI tools at work without approval or oversight from the IT or security team. A newer branch of the old problem called shadow IT.**
 >
-> *Beta · Day 15/40 · Wed 16 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 16/40 · Thu 17 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 
