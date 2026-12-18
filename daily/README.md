@@ -6,10 +6,10 @@
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
 > ## 🔔 Buzzer of the Day
-> ### [Shadow AI](2026-12/2026-12-17_beta16_shadow-ai.md)
-> **Employees using AI tools at work without approval or oversight from the IT or security team. A newer branch of the old problem called shadow IT.**
+> ### [Agentic Browser](2026-12/2026-12-18_beta17_agentic-browser.md)
+> **A web browser with a built-in AI agent that carries out multi-step tasks across websites for you, such as filling forms or comparing prices, instead of only showing or summarising pages.**
 >
-> *Beta · Day 16/40 · Thu 17 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 17/40 · Fri 18 Dec 2026 · read out by Hans Müller in Room 21*
 
 ### 2026-W49 · [weekly report](../weekly/2026-W49.md)
 
@@ -39,3 +39,4 @@
 | 14 | Tue 15 Dec 2026 | **[Agent Identity](2026-12/2026-12-15_beta14_agent-identity.md)** | A security idea: each AI agent gets its own verifiable digital identity, tied to its owner and permissions, instead of borrowing a person's login or a shared account. That makes its actions traceable and revocable. |
 | 15 | Wed 16 Dec 2026 | **[Agentic SOC](2026-12/2026-12-16_beta15_agentic-soc.md)** | A security operations centre where AI agents handle alert triage and investigation on their own, with humans supervising and approving key decisions, instead of an AI assistant that only suggests things to analysts. |
 | 16 | Thu 17 Dec 2026 | **[Shadow AI](2026-12/2026-12-17_beta16_shadow-ai.md)** | Employees using AI tools at work without approval or oversight from the IT or security team. A newer branch of the old problem called shadow IT. |
+| 17 | Fri 18 Dec 2026 | **[Agentic Browser](2026-12/2026-12-18_beta17_agentic-browser.md)** | A web browser with a built-in AI agent that carries out multi-step tasks across websites for you, such as filling forms or comparing prices, instead of only showing or summarising pages. |

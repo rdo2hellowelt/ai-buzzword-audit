@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [Shadow AI](daily/2026-12/2026-12-17_beta16_shadow-ai.md)
-> **Employees using AI tools at work without approval or oversight from the IT or security team. A newer branch of the old problem called shadow IT.**
+> ### [Agentic Browser](daily/2026-12/2026-12-18_beta17_agentic-browser.md)
+> **A web browser with a built-in AI agent that carries out multi-step tasks across websites for you, such as filling forms or comparing prices, instead of only showing or summarising pages.**
 >
-> *Beta · Day 16/40 · Thu 17 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 17/40 · Fri 18 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 
