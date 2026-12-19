@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [Agentic Browser](daily/2026-12/2026-12-18_beta17_agentic-browser.md)
-> **A web browser with a built-in AI agent that carries out multi-step tasks across websites for you, such as filling forms or comparing prices, instead of only showing or summarising pages.**
+> ### [Compound AI Systems](daily/2026-12/2026-12-19_beta18_compound-ai-systems.md)
+> **Instead of asking one big model, software chains several parts: model calls, retrieval from documents, external tools and safety checks. Results can improve, but there is more to build and debug.**
 >
-> *Beta · Day 17/40 · Fri 18 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 18/40 · Sat 19 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 
