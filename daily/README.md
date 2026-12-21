@@ -5,11 +5,11 @@
 **EN:** One AI buzzword a day, read out by Hans Müller in Room 21 and translated into plain English.
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
-> ## 🔔 Buzzer of the Day · latest
-> ### [Compound AI Systems](2026-12/2026-12-19_beta18_compound-ai-systems.md)
-> **Instead of asking one big model, software chains several parts: model calls, retrieval from documents, external tools and safety checks. Results can improve, but there is more to build and debug.**
+> ## 🔔 Buzzer of the Day
+> ### [AI-Native](2026-12/2026-12-21_beta20_ai-native.md)
+> **A product or company designed around AI from the ground up, so it would not work without it. In contrast, most firms add AI tools to existing products and processes.**
 >
-> *Beta · Day 18/40 · Sat 19 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 20/40 · Mon 21 Dec 2026 · read out by Hans Müller in Room 21*
 
 ### 2026-W49 · [weekly report](../weekly/2026-W49.md)
 
@@ -41,3 +41,9 @@
 | 16 | Thu 17 Dec 2026 | **[Shadow AI](2026-12/2026-12-17_beta16_shadow-ai.md)** | Employees using AI tools at work without approval or oversight from the IT or security team. A newer branch of the old problem called shadow IT. |
 | 17 | Fri 18 Dec 2026 | **[Agentic Browser](2026-12/2026-12-18_beta17_agentic-browser.md)** | A web browser with a built-in AI agent that carries out multi-step tasks across websites for you, such as filling forms or comparing prices, instead of only showing or summarising pages. |
 | 18 | Sat 19 Dec 2026 | **[Compound AI Systems](2026-12/2026-12-19_beta18_compound-ai-systems.md)** | Instead of asking one big model, software chains several parts: model calls, retrieval from documents, external tools and safety checks. Results can improve, but there is more to build and debug. |
+
+### 2026-W52 · [weekly report](../weekly/2026-W52.md)
+
+| Day | Date | Word | In plain English |
+| :-- | :-- | :-- | :-- |
+| 20 | Mon 21 Dec 2026 | **[AI-Native](2026-12/2026-12-21_beta20_ai-native.md)** | A product or company designed around AI from the ground up, so it would not work without it. In contrast, most firms add AI tools to existing products and processes. |

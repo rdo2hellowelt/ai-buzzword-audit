@@ -22,11 +22,11 @@
 
 </div>
 
-> ## 🔔 Buzzer of the Day · latest
-> ### [Compound AI Systems](daily/2026-12/2026-12-19_beta18_compound-ai-systems.md)
-> **Instead of asking one big model, software chains several parts: model calls, retrieval from documents, external tools and safety checks. Results can improve, but there is more to build and debug.**
+> ## 🔔 Buzzer of the Day
+> ### [AI-Native](daily/2026-12/2026-12-21_beta20_ai-native.md)
+> **A product or company designed around AI from the ground up, so it would not work without it. In contrast, most firms add AI tools to existing products and processes.**
 >
-> *Beta · Day 18/40 · Sat 19 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 20/40 · Mon 21 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 
