@@ -5,7 +5,7 @@
 **EN:** One AI buzzword a day, read out by Hans Müller in Room 21 and translated into plain English.
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
-> ## 🔔 Buzzer of the Day
+> ## 🔔 Buzzer of the Day · latest
 > ### [Compound AI Systems](2026-12/2026-12-19_beta18_compound-ai-systems.md)
 > **Instead of asking one big model, software chains several parts: model calls, retrieval from documents, external tools and safety checks. Results can improve, but there is more to build and debug.**
 >
