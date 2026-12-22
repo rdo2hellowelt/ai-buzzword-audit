@@ -6,10 +6,10 @@
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
 > ## 🔔 Buzzer of the Day
-> ### [AI-Native](2026-12/2026-12-21_beta20_ai-native.md)
-> **A product or company designed around AI from the ground up, so it would not work without it. In contrast, most firms add AI tools to existing products and processes.**
+> ### [Small Language Models](2026-12/2026-12-22_beta21_small-language-models.md)
+> **Language models with far fewer parameters than the big ones, from a few million to a few billion. They run cheaper and can work on edge devices, phones or company servers, but know less.**
 >
-> *Beta · Day 20/40 · Mon 21 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 21/40 · Tue 22 Dec 2026 · read out by Hans Müller in Room 21*
 
 ### 2026-W49 · [weekly report](../weekly/2026-W49.md)
 
@@ -47,3 +47,4 @@
 | Day | Date | Word | In plain English |
 | :-- | :-- | :-- | :-- |
 | 20 | Mon 21 Dec 2026 | **[AI-Native](2026-12/2026-12-21_beta20_ai-native.md)** | A product or company designed around AI from the ground up, so it would not work without it. In contrast, most firms add AI tools to existing products and processes. |
+| 21 | Tue 22 Dec 2026 | **[Small Language Models](2026-12/2026-12-22_beta21_small-language-models.md)** | Language models with far fewer parameters than the big ones, from a few million to a few billion. They run cheaper and can work on edge devices, phones or company servers, but know less. |
