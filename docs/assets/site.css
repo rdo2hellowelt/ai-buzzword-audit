@@ -27,4 +27,5 @@ h2{font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)
 .tag{display:grid;grid-template-columns:minmax(240px,380px) 1fr;gap:36px;align-items:start;padding:12px 0 40px}
 footer{background:#120f1e;margin-top:56px;padding:40px 0 48px;font-size:14px;color:#cfc7dd}footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
 footer h4{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}footer .breit{grid-column:1/-1}footer ol,footer ul{padding-left:20px;margin:0 0 10px}
+.banner{display:block;margin:4px 6px 28px 0}.banner img{width:100%;height:auto;border:4px solid var(--tinte);box-shadow:6px 6px 0 var(--tinte)}
 @media(max-width:760px){.hero,.tag{grid-template-columns:1fr}}
