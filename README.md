@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [Small Language Models](daily/2026-12/2026-12-22_beta21_small-language-models.md)
-> **Language models with far fewer parameters than the big ones, from a few million to a few billion. They run cheaper and can work on edge devices, phones or company servers, but know less.**
+> ### [Tokenmaxxing](daily/2026-12/2026-12-23_beta22_tokenmaxxing.md)
+> **Using as many AI tokens as possible at work, often because the employer counts or rewards it. Tokens are the small text units AI models process and bill. The count shows consumption, not results.**
 >
-> *Beta · Day 21/40 · Tue 22 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 22/40 · Wed 23 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 
