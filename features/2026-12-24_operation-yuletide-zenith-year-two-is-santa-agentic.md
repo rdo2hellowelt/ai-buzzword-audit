@@ -1,7 +1,7 @@
 ---
 title: "Operation Yuletide Zenith, Year Two: Is Santa Agentic?"
 date: "2026-12-24"
-medium: ""
+medium: "https://klangmeister.medium.com/operation-yuletide-zenith-year-two-is-santa-agentic-62514e74979f"
 web: "https://rdo2hellowelt.github.io/ai-buzzword-audit/f/2026-12-24-is-santa-agentic.html"
 author: "hans-mueller"
 lead: "The Triad Council reopens the file: is Santa an AI agent, or just very well branded?"
@@ -9,6 +9,8 @@ tags: ["buzzwords", "ai-agent", "agent-washing", "christmas"]
 ---
 
 # Operation Yuletide Zenith, Year Two: Is Santa Agentic?
+
+*Also on [Medium](https://klangmeister.medium.com/operation-yuletide-zenith-year-two-is-santa-agentic-62514e74979f) · 2026-12-24*
 
 [Home](../README.md) · [Buzzer of the Day](../daily/README.md) · [Weekly](../weekly/README.md) · [Monthly](../monthly/README.md) · [Yearly](../yearly/README.md) · [Glossary](../glossary/README.md) · [Features](README.md)
 
