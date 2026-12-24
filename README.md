@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [Tokenmaxxing](daily/2026-12/2026-12-23_beta22_tokenmaxxing.md)
-> **Using as many AI tokens as possible at work, often because the employer counts or rewards it. Tokens are the small text units AI models process and bill. The count shows consumption, not results.**
+> ### [Forward Deployed Engineer](daily/2026-12/2026-12-24_beta23_forward-deployed-engineer.md)
+> **A vendor's software engineer who works inside the customer's company for a while, connects the product to real systems and writes the missing code. In AI, often the step between demo and daily use.**
 >
-> *Beta · Day 22/40 · Wed 23 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 23/40 · Thu 24 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 

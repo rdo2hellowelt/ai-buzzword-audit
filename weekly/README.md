@@ -7,7 +7,7 @@
 
 | Week | Dates | Buzzer of the Week (edition) | Words |
 | :-- | :-- | :-- | :-- |
-| [2026-W52](2026-W52.md) | Mon 21 Dec 2026 – Wed 23 Dec 2026 | – | AI-Native · Small Language Models · Tokenmaxxing |
+| [2026-W52](2026-W52.md) | Mon 21 Dec 2026 – Thu 24 Dec 2026 | – | AI-Native · Small Language Models · Tokenmaxxing · Forward Deployed Engineer |
 | [2026-W51](2026-W51.md) | Tue 15 Dec 2026 – Sat 19 Dec 2026 | 🏆 Agentic SOC (2026-W52) | Agent Identity · Agentic SOC · Shadow AI · Agentic Browser · Compound AI Systems |
 | [2026-W50](2026-W50.md) | Mon 7 Dec 2026 – Sun 13 Dec 2026 | 🏆 Digital Labor (2026-W51) | Digital Labor · Sovereign Cloud · Agent Observability · Agentic Web · Context Rot · Agent Sprawl · Frontier Firm |
 | [2026-W49](2026-W49.md) | Thu 3 Dec 2026 – Sun 6 Dec 2026 | 🏆 AI Factory (2026-W50) | Agentic Commerce · AI Factory · Neocloud · Inference Economy |
