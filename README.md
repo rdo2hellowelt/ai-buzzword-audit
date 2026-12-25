@@ -22,7 +22,7 @@
 
 </div>
 
-> ## 🔔 Buzzer of the Day
+> ## 🔔 Buzzer of the Day · latest
 > ### [Forward Deployed Engineer](daily/2026-12/2026-12-24_beta23_forward-deployed-engineer.md)
 > **A vendor's software engineer who works inside the customer's company for a while, connects the product to real systems and writes the missing code. In AI, often the step between demo and daily use.**
 >

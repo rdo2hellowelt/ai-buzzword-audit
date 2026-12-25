@@ -5,7 +5,7 @@
 **EN:** One AI buzzword a day, read out by Hans Müller in Room 21 and translated into plain English.
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
-> ## 🔔 Buzzer of the Day
+> ## 🔔 Buzzer of the Day · latest
 > ### [Forward Deployed Engineer](2026-12/2026-12-24_beta23_forward-deployed-engineer.md)
 > **A vendor's software engineer who works inside the customer's company for a while, connects the product to real systems and writes the missing code. In AI, often the step between demo and daily use.**
 >
