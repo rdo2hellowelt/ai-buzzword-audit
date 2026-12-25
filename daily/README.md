@@ -5,11 +5,11 @@
 **EN:** One AI buzzword a day, read out by Hans Müller in Room 21 and translated into plain English.
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
-> ## 🔔 Buzzer of the Day · latest
-> ### [Forward Deployed Engineer](2026-12/2026-12-24_beta23_forward-deployed-engineer.md)
-> **A vendor's software engineer who works inside the customer's company for a while, connects the product to real systems and writes the missing code. In AI, often the step between demo and daily use.**
+> ## 🔔 Buzzer of the Day
+> ### [Harness Engineering](2026-12/2026-12-25_beta24_harness-engineering.md)
+> **Building everything around an AI model that lets it work as an agent: tools, memory, rules, tests. When the agent makes a mistake, you improve the surroundings so it does not happen again.**
 >
-> *Beta · Day 23/40 · Thu 24 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 24/40 · Fri 25 Dec 2026 · read out by Hans Müller in Room 21*
 
 ### 2026-W49 · [weekly report](../weekly/2026-W49.md)
 
@@ -50,3 +50,4 @@
 | 21 | Tue 22 Dec 2026 | **[Small Language Models](2026-12/2026-12-22_beta21_small-language-models.md)** | Language models with far fewer parameters than the big ones, from a few million to a few billion. They run cheaper and can work on edge devices, phones or company servers, but know less. |
 | 22 | Wed 23 Dec 2026 | **[Tokenmaxxing](2026-12/2026-12-23_beta22_tokenmaxxing.md)** | Using as many AI tokens as possible at work, often because the employer counts or rewards it. Tokens are the small text units AI models process and bill. The count shows consumption, not results. |
 | 23 | Thu 24 Dec 2026 | **[Forward Deployed Engineer](2026-12/2026-12-24_beta23_forward-deployed-engineer.md)** | A vendor's software engineer who works inside the customer's company for a while, connects the product to real systems and writes the missing code. In AI, often the step between demo and daily use. |
+| 24 | Fri 25 Dec 2026 | **[Harness Engineering](2026-12/2026-12-25_beta24_harness-engineering.md)** | Building everything around an AI model that lets it work as an agent: tools, memory, rules, tests. When the agent makes a mistake, you improve the surroundings so it does not happen again. |

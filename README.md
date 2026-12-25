@@ -22,11 +22,11 @@
 
 </div>
 
-> ## 🔔 Buzzer of the Day · latest
-> ### [Forward Deployed Engineer](daily/2026-12/2026-12-24_beta23_forward-deployed-engineer.md)
-> **A vendor's software engineer who works inside the customer's company for a while, connects the product to real systems and writes the missing code. In AI, often the step between demo and daily use.**
+> ## 🔔 Buzzer of the Day
+> ### [Harness Engineering](daily/2026-12/2026-12-25_beta24_harness-engineering.md)
+> **Building everything around an AI model that lets it work as an agent: tools, memory, rules, tests. When the agent makes a mistake, you improve the surroundings so it does not happen again.**
 >
-> *Beta · Day 23/40 · Thu 24 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 24/40 · Fri 25 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 
