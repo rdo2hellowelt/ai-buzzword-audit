@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [Harness Engineering](daily/2026-12/2026-12-25_beta24_harness-engineering.md)
-> **Building everything around an AI model that lets it work as an agent: tools, memory, rules, tests. When the agent makes a mistake, you improve the surroundings so it does not happen again.**
+> ### [SaaSpocalypse](daily/2026-12/2026-12-26_beta25_saaspocalypse.md)
+> **The fear that AI agents make rented business software (SaaS) unnecessary, and the fall in software shares that came with it. Many experts expect new pricing and a mix, not the end.**
 >
-> *Beta · Day 24/40 · Fri 25 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 25/40 · Sat 26 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 

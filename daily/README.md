@@ -6,10 +6,10 @@
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
 > ## 🔔 Buzzer of the Day
-> ### [Harness Engineering](2026-12/2026-12-25_beta24_harness-engineering.md)
-> **Building everything around an AI model that lets it work as an agent: tools, memory, rules, tests. When the agent makes a mistake, you improve the surroundings so it does not happen again.**
+> ### [SaaSpocalypse](2026-12/2026-12-26_beta25_saaspocalypse.md)
+> **The fear that AI agents make rented business software (SaaS) unnecessary, and the fall in software shares that came with it. Many experts expect new pricing and a mix, not the end.**
 >
-> *Beta · Day 24/40 · Fri 25 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 25/40 · Sat 26 Dec 2026 · read out by Hans Müller in Room 21*
 
 ### 2026-W49 · [weekly report](../weekly/2026-W49.md)
 
@@ -51,3 +51,4 @@
 | 22 | Wed 23 Dec 2026 | **[Tokenmaxxing](2026-12/2026-12-23_beta22_tokenmaxxing.md)** | Using as many AI tokens as possible at work, often because the employer counts or rewards it. Tokens are the small text units AI models process and bill. The count shows consumption, not results. |
 | 23 | Thu 24 Dec 2026 | **[Forward Deployed Engineer](2026-12/2026-12-24_beta23_forward-deployed-engineer.md)** | A vendor's software engineer who works inside the customer's company for a while, connects the product to real systems and writes the missing code. In AI, often the step between demo and daily use. |
 | 24 | Fri 25 Dec 2026 | **[Harness Engineering](2026-12/2026-12-25_beta24_harness-engineering.md)** | Building everything around an AI model that lets it work as an agent: tools, memory, rules, tests. When the agent makes a mistake, you improve the surroundings so it does not happen again. |
+| 25 | Sat 26 Dec 2026 | **[SaaSpocalypse](2026-12/2026-12-26_beta25_saaspocalypse.md)** | The fear that AI agents make rented business software (SaaS) unnecessary, and the fall in software shares that came with it. Many experts expect new pricing and a mix, not the end. |
