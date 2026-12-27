@@ -5,7 +5,7 @@
 **EN:** One AI buzzword a day, read out by Hans Müller in Room 21 and translated into plain English.
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
-> ## 🔔 Buzzer of the Day
+> ## 🔔 Buzzer of the Day · latest
 > ### [SaaSpocalypse](2026-12/2026-12-26_beta25_saaspocalypse.md)
 > **The fear that AI agents make rented business software (SaaS) unnecessary, and the fall in software shares that came with it. Many experts expect new pricing and a mix, not the end.**
 >
