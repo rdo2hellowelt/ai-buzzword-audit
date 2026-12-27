@@ -22,11 +22,11 @@
 
 </div>
 
-> ## 🔔 Buzzer of the Day · latest
-> ### [SaaSpocalypse](daily/2026-12/2026-12-26_beta25_saaspocalypse.md)
-> **The fear that AI agents make rented business software (SaaS) unnecessary, and the fall in software shares that came with it. Many experts expect new pricing and a mix, not the end.**
+> ## 🔔 Buzzer of the Day
+> ### [Dark Factory](daily/2026-12/2026-12-27_beta26_dark-factory.md)
+> **Software built by AI agents from request to release, with few or no humans in between. Nobody reads the code; other machines check it. The name comes from factories where robots work without light.**
 >
-> *Beta · Day 25/40 · Sat 26 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 26/40 · Sun 27 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 
