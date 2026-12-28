@@ -6,10 +6,10 @@
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
 > ## 🔔 Buzzer of the Day
-> ### [Dark Factory](2026-12/2026-12-27_beta26_dark-factory.md)
-> **Software built by AI agents from request to release, with few or no humans in between. Nobody reads the code; other machines check it. The name comes from factories where robots work without light.**
+> ### [Cognitive Debt](2026-12/2026-12-28_beta27_cognitive-debt.md)
+> **The gap between work finished with AI and what people actually understand of it. In software teams: the code runs, but nobody can explain why any more. Like money debt, it gets expensive later.**
 >
-> *Beta · Day 26/40 · Sun 27 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 27/40 · Mon 28 Dec 2026 · read out by Hans Müller in Room 21*
 
 ### 2026-W49 · [weekly report](../weekly/2026-W49.md)
 
@@ -53,3 +53,9 @@
 | 24 | Fri 25 Dec 2026 | **[Harness Engineering](2026-12/2026-12-25_beta24_harness-engineering.md)** | Building everything around an AI model that lets it work as an agent: tools, memory, rules, tests. When the agent makes a mistake, you improve the surroundings so it does not happen again. |
 | 25 | Sat 26 Dec 2026 | **[SaaSpocalypse](2026-12/2026-12-26_beta25_saaspocalypse.md)** | The fear that AI agents make rented business software (SaaS) unnecessary, and the fall in software shares that came with it. Many experts expect new pricing and a mix, not the end. |
 | 26 | Sun 27 Dec 2026 | **[Dark Factory](2026-12/2026-12-27_beta26_dark-factory.md)** | Software built by AI agents from request to release, with few or no humans in between. Nobody reads the code; other machines check it. The name comes from factories where robots work without light. |
+
+### 2026-W53 · [weekly report](../weekly/2026-W53.md)
+
+| Day | Date | Word | In plain English |
+| :-- | :-- | :-- | :-- |
+| 27 | Mon 28 Dec 2026 | **[Cognitive Debt](2026-12/2026-12-28_beta27_cognitive-debt.md)** | The gap between work finished with AI and what people actually understand of it. In software teams: the code runs, but nobody can explain why any more. Like money debt, it gets expensive later. |

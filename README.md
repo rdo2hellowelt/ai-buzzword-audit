@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [Dark Factory](daily/2026-12/2026-12-27_beta26_dark-factory.md)
-> **Software built by AI agents from request to release, with few or no humans in between. Nobody reads the code; other machines check it. The name comes from factories where robots work without light.**
+> ### [Cognitive Debt](daily/2026-12/2026-12-28_beta27_cognitive-debt.md)
+> **The gap between work finished with AI and what people actually understand of it. In software teams: the code runs, but nobody can explain why any more. Like money debt, it gets expensive later.**
 >
-> *Beta · Day 26/40 · Sun 27 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 27/40 · Mon 28 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 
