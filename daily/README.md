@@ -6,10 +6,10 @@
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
 > ## 🔔 Buzzer of the Day
-> ### [Cognitive Debt](2026-12/2026-12-28_beta27_cognitive-debt.md)
-> **The gap between work finished with AI and what people actually understand of it. In software teams: the code runs, but nobody can explain why any more. Like money debt, it gets expensive later.**
+> ### [Loop Engineering](2026-12/2026-12-29_beta28_loop-engineering.md)
+> **Instead of typing every prompt yourself, you build a system that prompts the AI agent, checks the result and sends it back to work until a set condition is met. People still have to check.**
 >
-> *Beta · Day 27/40 · Mon 28 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 28/40 · Tue 29 Dec 2026 · read out by Hans Müller in Room 21*
 
 ### 2026-W49 · [weekly report](../weekly/2026-W49.md)
 
@@ -59,3 +59,4 @@
 | Day | Date | Word | In plain English |
 | :-- | :-- | :-- | :-- |
 | 27 | Mon 28 Dec 2026 | **[Cognitive Debt](2026-12/2026-12-28_beta27_cognitive-debt.md)** | The gap between work finished with AI and what people actually understand of it. In software teams: the code runs, but nobody can explain why any more. Like money debt, it gets expensive later. |
+| 28 | Tue 29 Dec 2026 | **[Loop Engineering](2026-12/2026-12-29_beta28_loop-engineering.md)** | Instead of typing every prompt yourself, you build a system that prompts the AI agent, checks the result and sends it back to work until a set condition is met. People still have to check. |
