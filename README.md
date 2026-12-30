@@ -62,7 +62,7 @@ The year-end finale: 12 survivors, 40 retired hype words, and Agentic crowned Bu
 
 ## 🍎🍐 Also from K'Town · Auch aus K'Town
 
-[The Gossip](https://rdo2hellowelt.github.io/the-gossip/) · [On the Soundtrack](https://rdo2hellowelt.github.io/on-the-soundtrack/) · [Sir Henry's Chronicles](https://rdo2hellowelt.github.io/sir-henrys-chronicles/) · [apfelkern](https://github.com/rdo2hellowelt/apfelkern) · [birnenkern](https://github.com/rdo2hellowelt/birnenkern)
+[The Gossip](https://rdo2hellowelt.github.io/the-gossip/) · [On the Soundtrack](https://rdo2hellowelt.github.io/on-the-soundtrack/) · [Sir Henry's Chronicles](https://rdo2hellowelt.github.io/sir-henrys-chronicles/) · [Ruby Tuesday](https://rdo2hellowelt.github.io/ruby-tuesday/) · [apfelkern](https://github.com/rdo2hellowelt/apfelkern) · [birnenkern](https://github.com/rdo2hellowelt/birnenkern)
 
 ## ⚖️ Fine print · Kleingedrucktes
 
