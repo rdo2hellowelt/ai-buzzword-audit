@@ -7,7 +7,7 @@
 
 | Week | Dates | Buzzer of the Week (edition) | Words |
 | :-- | :-- | :-- | :-- |
-| [2026-W53](2026-W53.md) | Mon 28 Dec 2026 – Tue 29 Dec 2026 | – | Cognitive Debt · Loop Engineering |
+| [2026-W53](2026-W53.md) | Mon 28 Dec 2026 – Wed 30 Dec 2026 | – | Cognitive Debt · Loop Engineering · Context Graph |
 | [2026-W52](2026-W52.md) | Mon 21 Dec 2026 – Sun 27 Dec 2026 | 🏆 AI-Native (2026-W53) | AI-Native · Small Language Models · Tokenmaxxing · Forward Deployed Engineer · Harness Engineering · SaaSpocalypse · Dark Factory |
 | [2026-W51](2026-W51.md) | Tue 15 Dec 2026 – Sat 19 Dec 2026 | 🏆 Agentic SOC (2026-W52) | Agent Identity · Agentic SOC · Shadow AI · Agentic Browser · Compound AI Systems |
 | [2026-W50](2026-W50.md) | Mon 7 Dec 2026 – Sun 13 Dec 2026 | 🏆 Digital Labor (2026-W51) | Digital Labor · Sovereign Cloud · Agent Observability · Agentic Web · Context Rot · Agent Sprawl · Frontier Firm |

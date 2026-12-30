@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [Loop Engineering](daily/2026-12/2026-12-29_beta28_loop-engineering.md)
-> **Instead of typing every prompt yourself, you build a system that prompts the AI agent, checks the result and sends it back to work until a set condition is met. People still have to check.**
+> ### [Context Graph](daily/2026-12/2026-12-30_beta29_context-graph.md)
+> **A map of a company's knowledge for AI agents: who decided what, when, on which rule and with which exception. The idea: the agent looks up how similar cases were handled before.**
 >
-> *Beta · Day 28/40 · Tue 29 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 29/40 · Wed 30 Dec 2026 · read out by Hans Müller in Room 21*
 
 ---
 
