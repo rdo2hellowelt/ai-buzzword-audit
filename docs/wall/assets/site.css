@@ -75,7 +75,7 @@ dialog{border:0;padding:0;background:#121823;color:var(--cream);max-width:min(86
 @media(max-width:760px){.kf{grid-template-columns:1fr}.kf video,.kf img{aspect-ratio:1;object-position:center 45%}.kf .t{padding:22px}}
 @media(hover:none){.st:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){.st,.st i{transition:none}}
-/* Wall of Sound */
+/* Wall of Buzzers */
 .ruhm{padding:22px 0 0;margin-bottom:54px}.ruhm h2{font:700 clamp(38px,6.4vw,84px)/1 var(--sans);margin:0 0 10px}.ruhm p{font:italic 20px/1.5 var(--serif);color:#cfc8b8;margin:0 0 22px;max-width:60ch}
 /* Wortseite, Woche, Register */
 .akte{display:grid;grid-template-columns:minmax(240px,340px) 1fr;gap:52px;padding-top:36px;padding-bottom:44px;align-items:start}.akte h1,.seite h1{font:700 clamp(36px,5.4vw,66px)/1.04 var(--sans);margin:12px 0 18px;overflow-wrap:anywhere}.film{margin:0 0 22px}.film video,.film img{width:100%;aspect-ratio:9/16;border-radius:6px;background:#000;image-rendering:pixelated;object-fit:cover}.film figcaption{font:500 13px/1.4 var(--sans);color:#a9a292;margin-top:8px}
