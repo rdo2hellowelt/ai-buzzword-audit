@@ -6,10 +6,10 @@
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
 > ## 🔔 Buzzer of the Day
-> ### [Context Graph](2026-12/2026-12-30_beta29_context-graph.md)
-> **A map of a company's knowledge for AI agents: who decided what, when, on which rule and with which exception. The idea: the agent looks up how similar cases were handled before.**
+> ### [Capability Overhang](2026-12/2026-12-31_beta30_capability-overhang.md)
+> **The gap between what AI models can already do and what people and companies actually get out of them. In another sense: hidden abilities a model shows only with the right method.**
 >
-> *Beta · Day 29/40 · Wed 30 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 30/40 · Thu 31 Dec 2026 · read out by Hans Müller in Room 21*
 
 ### 2026-W49 · [weekly report](../weekly/2026-W49.md)
 
@@ -61,3 +61,4 @@
 | 27 | Mon 28 Dec 2026 | **[Cognitive Debt](2026-12/2026-12-28_beta27_cognitive-debt.md)** | The gap between work finished with AI and what people actually understand of it. In software teams: the code runs, but nobody can explain why any more. Like money debt, it gets expensive later. |
 | 28 | Tue 29 Dec 2026 | **[Loop Engineering](2026-12/2026-12-29_beta28_loop-engineering.md)** | Instead of typing every prompt yourself, you build a system that prompts the AI agent, checks the result and sends it back to work until a set condition is met. People still have to check. |
 | 29 | Wed 30 Dec 2026 | **[Context Graph](2026-12/2026-12-30_beta29_context-graph.md)** | A map of a company's knowledge for AI agents: who decided what, when, on which rule and with which exception. The idea: the agent looks up how similar cases were handled before. |
+| 30 | Thu 31 Dec 2026 | **[Capability Overhang](2026-12/2026-12-31_beta30_capability-overhang.md)** | The gap between what AI models can already do and what people and companies actually get out of them. In another sense: hidden abilities a model shows only with the right method. |
