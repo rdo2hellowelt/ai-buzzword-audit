@@ -58,6 +58,8 @@ The year-end finale: 12 survivors, 40 retired hype words, and Agentic crowned Bu
 
 **Hans Müller** writes the monthly audit, keeps the Nerd Box in Room 21 and reads one buzzword a day. Sunglasses, argyle vest, pointer in his left hand. **Sir Henry** pulls the face of the day. He never says a word.
 
+One word a day, also on TikTok: [@room21.daily](https://www.tiktok.com/@room21.daily) · Jeden Tag ein Wort, auch auf TikTok.
+
 *Fictional characters from [The Gossip of K'Town](https://www.tiktok.com/@thegossipofktown). German suburb. American radio.*
 
 ## 🍎🍐 Also from K'Town · Auch aus K'Town
