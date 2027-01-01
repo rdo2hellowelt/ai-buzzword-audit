@@ -23,10 +23,10 @@
 </div>
 
 > ## 🔔 Buzzer of the Day
-> ### [Capability Overhang](daily/2026-12/2026-12-31_beta30_capability-overhang.md)
-> **The gap between what AI models can already do and what people and companies actually get out of them. In another sense: hidden abilities a model shows only with the right method.**
+> ### [Workslop](daily/2027-01/2027-01-01_beta31_workslop.md)
+> **AI-generated work, such as emails, reports or slides, that looks finished but lacks substance. The effort does not disappear: whoever receives it has to check it, fix it or do it again.**
 >
-> *Beta · Day 30/40 · Thu 31 Dec 2026 · read out by Hans Müller in Room 21*
+> *Beta · Day 31/40 · Fri 1 Jan 2027 · read out by Hans Müller in Room 21*
 
 ---
 
