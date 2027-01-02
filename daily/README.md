@@ -6,10 +6,10 @@
 **DE:** Jeden Tag ein KI-Modewort, vorgelesen von Hans Müller in Zimmer 21 und in Klartext übersetzt.
 
 > ## 🔔 Buzzer of the Day
-> ### [Workslop](2027-01/2027-01-01_beta31_workslop.md)
-> **AI-generated work, such as emails, reports or slides, that looks finished but lacks substance. The effort does not disappear: whoever receives it has to check it, fix it or do it again.**
+> ### [Ambient Agents](2027-01/2027-01-02_beta32_ambient-agents.md)
+> **AI agents that run in the background and react to events, such as a new email, instead of waiting for a typed question. People still have to decide what they may do alone.**
 >
-> *Beta · Day 31/40 · Fri 1 Jan 2027 · read out by Hans Müller in Room 21*
+> *Beta · Day 32/40 · Sat 2 Jan 2027 · read out by Hans Müller in Room 21*
 
 ### 2026-W49 · [weekly report](../weekly/2026-W49.md)
 
@@ -63,3 +63,4 @@
 | 29 | Wed 30 Dec 2026 | **[Context Graph](2026-12/2026-12-30_beta29_context-graph.md)** | A map of a company's knowledge for AI agents: who decided what, when, on which rule and with which exception. The idea: the agent looks up how similar cases were handled before. |
 | 30 | Thu 31 Dec 2026 | **[Capability Overhang](2026-12/2026-12-31_beta30_capability-overhang.md)** | The gap between what AI models can already do and what people and companies actually get out of them. In another sense: hidden abilities a model shows only with the right method. |
 | 31 | Fri 1 Jan 2027 | **[Workslop](2027-01/2027-01-01_beta31_workslop.md)** | AI-generated work, such as emails, reports or slides, that looks finished but lacks substance. The effort does not disappear: whoever receives it has to check it, fix it or do it again. |
+| 32 | Sat 2 Jan 2027 | **[Ambient Agents](2027-01/2027-01-02_beta32_ambient-agents.md)** | AI agents that run in the background and react to events, such as a new email, instead of waiting for a typed question. People still have to decide what they may do alone. |
